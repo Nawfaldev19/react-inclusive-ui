@@ -142,7 +142,7 @@ Strategy, notable cases, and known gaps: [docs/TESTING.md](docs/TESTING.md).
 
 ## Project status
 
-Complete as a portfolio demo (v1.1.0, see the [changelog](CHANGELOG.md)). Not published or deployed; run the documentation site locally with the quick start above.
+Complete as a portfolio demo (v1.1.0, see the [changelog](CHANGELOG.md)). The documentation site is live at [nawfaldev19.github.io/react-inclusive-ui](https://nawfaldev19.github.io/react-inclusive-ui/) and redeploys on every push to `main`; the package is not published to npm.
 
 <details>
 <summary>Recapturing the screenshot</summary>
