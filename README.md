@@ -2,6 +2,8 @@
 
 An accessible React component library for a fictional group of makerspace apps: dialogs, tabs, tables, toasts, and form fields that work by keyboard and screen reader out of the box, with tested design tokens and a live documentation site.
 
+**Live demo:** [nawfaldev19.github.io/react-inclusive-ui](https://nawfaldev19.github.io/react-inclusive-ui/)
+
 [![CI](https://github.com/Nawfaldev19/react-inclusive-ui/actions/workflows/ci.yml/badge.svg)](https://github.com/Nawfaldev19/react-inclusive-ui/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
